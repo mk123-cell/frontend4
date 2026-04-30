@@ -1,0 +1,296 @@
+html,
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(255, 252, 247);
+}
+ #nav {
+  height: 60px;
+  width: 100%;
+  background-color: white;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+#nav h1 {
+  padding-left: 95px;
+  font-family: monument;
+  letter-spacing: -2px;
+}
+#nav h2 {
+  /* background-color: aqua; */
+  height: 100%;
+  width: 18%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-right: 3px solid black;
+  font-weight: 200;
+  padding-right: 25px;
+}
+#nav h2:nth-last-child(1) {
+  width: 100px;
+  border-right: none;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+#nav h1::after{
+  content: "@";
+  font-size: large; 
+  /* bottom: 1vh;  */
+  position: absolute;
+} 
+#nav h1::after{
+  content: "modelmanagement";
+  /* position: absolute; */
+  bottom: 2vh;
+}
+#center {
+  height: 66.5vh;
+  width: 8vw;
+  /* background-color: black; */
+  padding: 4vw;
+}
+#content {
+  height: 75vh;
+  width: 80vw;
+  /* background-color: cyan; */
+  position: relative;
+  margin-left: 50px auto;
+  padding: 0 5vw;
+}
+#content img {
+  height: 100%;
+  width: 100%;
+}
+
+#cover1 {
+  height: 45vh;
+  width: 80vw;
+  /* background-color: blueviolet; */
+  bottom: 0;
+  position: absolute;
+  backdrop-filter: blur(1.5px);
+}
+#cover1 h1 {
+  padding: 55px;
+  line-height: 45px;
+  color: white;
+  margin-left: 6%;
+}
+#cover1 hr {
+  align-items: center;
+  height: 2px solid white;
+  margin-top: -35px;
+  width: 80%;
+}
+#gola {
+  height: 13vh;
+  width: 8vw;
+  border: 2px solid black;
+  border-radius: 50%;
+  color: white;
+  font-size: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  right: 125px;
+  bottom: 138px;
+  position: absolute;
+}
+#scroll {
+  height: 40vh;
+  width: 100%;
+  /* background-color: aqua; */
+  /* margin-bottom: 25%; */
+  padding-bottom: 3%;
+  margin-top: 0;
+  white-space: nowrap;
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+#scroll img {
+  height: 250px;
+  width: 214px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 30% 30%;
+  padding-top: 2%;
+}
+#container {
+  height: 100%;
+  width: 100%;
+  /* background-color: aquamarine; */
+  display: inline-block;
+  /* margin-top: 35px; */
+  animation-name: modi;
+  animation-duration: 8s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+@keyframes modi {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+#alpha {
+  height: 70px;
+  width: 100%;
+  /* background-color: antiquewhite; */
+  color: black;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  align-items: center;
+}
+#alpha h4 {
+  font-size: 28px;
+  height: 50px;
+  width: 4vw;
+  /* background-color: aquamarine; */
+  border-radius: 50%;
+  border: 2px solid black;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  margin-right: 2%;
+  text-transform: uppercase;
+  font-weight: 500;
+  border-bottom: 2px solid black;
+}
+#alpha h5 {
+  font-size: 20px;
+  /* background-color: rebeccapurple; */
+  height: 5vh;
+  width: 2vw;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  /* border: 2px solid black; */
+  align-items: center;
+  transition: all ease 0.2s;
+}
+#alpha h5:hover {
+  outline: 1.5px solid black;
+}
+#kilo {
+  height: 92vh;
+  width: 100%;
+  /* background-color: blue; */
+  display: flex;
+  justify-content: space-evenly;
+}
+#p1 img {
+  height: 90vh;
+  width: 54vw;
+  /* margin: 3%; */
+  padding-top: 4%;
+  border-radius: 4%;
+  
+}
+#p2 img {
+  height: 70vh;
+  width: 35vw;
+  /* margin-top: 4%; */
+  padding-top: 5%;
+  border-radius: 4%;
+}
+#p2 p {
+  font-size: 20px;
+}
+#scroll1 {
+  height: 100px;
+  width: 100%;
+  /* background-color: aquamarine; */
+  border-bottom: 2px solid black;
+  border-top: 2px solid black;
+  /* padding: 1px; */
+  white-space: nowrap;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  margin-top: 50px;
+  
+}
+
+#scroll1 h4 {
+
+  font-size: 30px;
+  letter-spacing: 1px;
+  display: inline-block;
+  -webkit-text-stroke: 1.5px black; 
+   color: transparent;
+  align-items: center;
+  /* background-color: blanchedalmond; */
+  animation-name: animota;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  margin-top: 0% auto;
+}
+@keyframes animota {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100%));
+  }
+}
+
+#rola1 {
+  height: 100%;
+  width: 100%;
+  /* background-color: blue; */
+}
+@media(max-width:600px) {
+  #nav {
+  height: 60px;
+  width: 100%;
+  background-color: white;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  margin-top: 10px;
+}
+#nav h1 {
+  padding-left: 95px;
+  font-family: monument;
+  letter-spacing: -2px;
+}
+#nav h2 {
+  /* background-color: aqua; */
+  height: 100%;
+  width: 18%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-right: 3px solid black;
+  font-weight: 200;
+  padding-right: 25px;
+  font-family: Monument;
+}
+#nav h2:nth-last-child(1) {
+  width: 100px;
+  border-right: none;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+#nav h1::after{
+  content: "@";
+  font-size: large;
+}
+
+}
